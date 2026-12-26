@@ -44,25 +44,25 @@ Building **open-source local AI tooling** (`npm i -g platodoom` — free Colab G
 
 ### Flagship PLATODOOM &amp; GraphRAG
 
-| Stars | Project | Description |
-|:-----:|---------|-------------|
-| <img src="https://img.shields.io/github/stars/LuisP1028/platodoom-cli?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**platodoom-cli**](https://github.com/LuisP1028/platodoom-cli) | Open-source AI coding, reasoning &amp; dual-engine (`vLLM` + `llama.cpp`) CLI giving solo devs free Colab GPUs (`npm i -g platodoom`) · [**Docs**](https://luisp1028.github.io/platodoom-cli/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/lag-policy-engine-showcase?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**lag-policy-engine-showcase**](https://github.com/LuisP1028/lag-policy-engine-showcase) | Interactive 8-hop legislative-to-administrative GraphRAG policy engine showcase · [**Live Demo**](https://luisp1028.github.io/lag-policy-engine-showcase/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/LAG?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**LAG**](https://github.com/LuisP1028/LAG) | Lymphedema Treatment Act Knowledge Graph &amp; GraphRAG policy corpus |
-| <img src="https://img.shields.io/github/stars/LuisP1028/SkateAlley?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**platodoom.com**](https://github.com/LuisP1028/SkateAlley) | Interactive 3D Three.js spatial portfolio &amp; smoked-amber hologram hub · [**Live Site**](https://platodoom.com) |
+| Project | Description |
+|---------|-------------|
+| [**platodoom-cli**](https://github.com/LuisP1028/platodoom-cli) | Open-source AI coding, reasoning &amp; dual-engine (`vLLM` + `llama.cpp`) CLI giving solo devs free Colab GPUs (`npm i -g platodoom`) · [**Docs**](https://luisp1028.github.io/platodoom-cli/) |
+| [**lag-policy-engine-showcase**](https://github.com/LuisP1028/lag-policy-engine-showcase) | Interactive 8-hop legislative-to-administrative GraphRAG policy engine showcase · [**Live Demo**](https://luisp1028.github.io/lag-policy-engine-showcase/) |
+| [**LAG**](https://github.com/LuisP1028/LAG) | Lymphedema Treatment Act Knowledge Graph &amp; GraphRAG policy corpus |
+| [**platodoom.com**](https://github.com/LuisP1028/SkateAlley) | Interactive 3D Three.js spatial portfolio &amp; smoked-amber hologram hub · [**Live Site**](https://platodoom.com) |
 
 ### Open-Source Study Guides
 
-| Stars | Study Guide | Focus |
-|:-----:|-------------|-------|
-| <img src="https://img.shields.io/github/stars/LuisP1028/AWS-GenAI-Developer-Pro-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**AWS GenAI Developer Pro (AIP-C01)**](https://github.com/LuisP1028/AWS-GenAI-Developer-Pro-Study-Guide) | AWS Certified Generative AI Developer – Professional · [**Live Guide**](https://luisp1028.github.io/AWS-GenAI-Developer-Pro-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/AWS-ML-Engineer-Associate-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**AWS ML Engineer Associate (MLA-C02)**](https://github.com/LuisP1028/AWS-ML-Engineer-Associate-Study-Guide) | AWS Certified Machine Learning Engineer – Associate · [**Live Guide**](https://luisp1028.github.io/AWS-ML-Engineer-Associate-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Large-Language-Model-Core-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Large Language Model Core**](https://github.com/LuisP1028/Large-Language-Model-Core-Study-Guide) | Transformer architectures, training, quantization &amp; inference · [**Live Guide**](https://luisp1028.github.io/Large-Language-Model-Core-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Deep-Learning-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Deep Learning Study Guide**](https://github.com/LuisP1028/Deep-Learning-Study-Guide) | Neural networks, backpropagation &amp; modern deep learning · [**Live Guide**](https://luisp1028.github.io/Deep-Learning-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Bayesian-Modeling-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Bayesian Modeling Study Guide**](https://github.com/LuisP1028/Bayesian-Modeling-Study-Guide) | Probabilistic inference, priors, posteriors &amp; sampling · [**Live Guide**](https://luisp1028.github.io/Bayesian-Modeling-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Graph-Theory-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Graph Theory Study Guide**](https://github.com/LuisP1028/Graph-Theory-Study-Guide) | Graph structures, traversal &amp; network algorithms · [**Live Guide**](https://luisp1028.github.io/Graph-Theory-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Optimization-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Optimization Study Guide**](https://github.com/LuisP1028/Optimization-Study-Guide) | Convex &amp; numerical optimization for machine learning · [**Live Guide**](https://luisp1028.github.io/Optimization-Study-Guide/) |
-| <img src="https://img.shields.io/github/stars/LuisP1028/Designing-Data-Intensive-Applications-Study-Guide?style=flat-square&label=%E2%98%85&labelColor=1a120a&color=d97706" alt="stars" /> | [**Designing Data-Intensive Applications**](https://github.com/LuisP1028/Designing-Data-Intensive-Applications-Study-Guide) | Distributed systems, storage engines &amp; data pipelines · [**Live Guide**](https://luisp1028.github.io/Designing-Data-Intensive-Applications-Study-Guide/) |
+| Study Guide | Focus |
+|-------------|-------|
+| [**AWS GenAI Developer Pro (AIP-C01)**](https://github.com/LuisP1028/AWS-GenAI-Developer-Pro-Study-Guide) | AWS Certified Generative AI Developer – Professional · [**Live Guide**](https://luisp1028.github.io/AWS-GenAI-Developer-Pro-Study-Guide/) |
+| [**AWS ML Engineer Associate (MLA-C02)**](https://github.com/LuisP1028/AWS-ML-Engineer-Associate-Study-Guide) | AWS Certified Machine Learning Engineer – Associate · [**Live Guide**](https://luisp1028.github.io/AWS-ML-Engineer-Associate-Study-Guide/) |
+| [**Large Language Model Core**](https://github.com/LuisP1028/Large-Language-Model-Core-Study-Guide) | Transformer architectures, training, quantization &amp; inference · [**Live Guide**](https://luisp1028.github.io/Large-Language-Model-Core-Study-Guide/) |
+| [**Deep Learning Study Guide**](https://github.com/LuisP1028/Deep-Learning-Study-Guide) | Neural networks, backpropagation &amp; modern deep learning · [**Live Guide**](https://luisp1028.github.io/Deep-Learning-Study-Guide/) |
+| [**Bayesian Modeling Study Guide**](https://github.com/LuisP1028/Bayesian-Modeling-Study-Guide) | Probabilistic inference, priors, posteriors &amp; sampling · [**Live Guide**](https://luisp1028.github.io/Bayesian-Modeling-Study-Guide/) |
+| [**Graph Theory Study Guide**](https://github.com/LuisP1028/Graph-Theory-Study-Guide) | Graph structures, traversal &amp; network algorithms · [**Live Guide**](https://luisp1028.github.io/Graph-Theory-Study-Guide/) |
+| [**Optimization Study Guide**](https://github.com/LuisP1028/Optimization-Study-Guide) | Convex &amp; numerical optimization for machine learning · [**Live Guide**](https://luisp1028.github.io/Optimization-Study-Guide/) |
+| [**Designing Data-Intensive Applications**](https://github.com/LuisP1028/Designing-Data-Intensive-Applications-Study-Guide) | Distributed systems, storage engines &amp; data pipelines · [**Live Guide**](https://luisp1028.github.io/Designing-Data-Intensive-Applications-Study-Guide/) |
 
 **[View all public repositories →](https://github.com/LuisP1028?tab=repositories)**
 
