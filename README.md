@@ -46,7 +46,7 @@ Building **open-source local AI tooling** (`npm i -g platodoom` — free Colab G
 
 | Project | Description |
 |---------|-------------|
-| [**platodoom-cli**](https://github.com/LuisP1028/platodoom-cli) | Open-source AI coding, reasoning &amp; dual-engine (`vLLM` + `llama.cpp`) CLI giving solo devs free Colab GPUs (`npm i -g platodoom`) · [**Docs**](https://luisp1028.github.io/platodoom-cli/) |
+| [**platodoom-cli**](https://github.com/LuisP1028/platodoom-cli) | Open-source AI coding, reasoning &amp; dual-engine (`vLLM` + `llama.cpp`) CLI giving solo devs free Colab GPUs (`npm i -g platodoom`) · <a href="https://www.npmjs.com/package/platodoom"><img src="https://img.shields.io/npm/v/platodoom?style=flat-square&label=npm&labelColor=1a120a&color=d97706" alt="npm" valign="middle" /></a> · [**Docs**](https://luisp1028.github.io/platodoom-cli/) |
 | [**lag-policy-engine-showcase**](https://github.com/LuisP1028/lag-policy-engine-showcase) | Interactive 8-hop legislative-to-administrative GraphRAG policy engine showcase · [**Live Demo**](https://luisp1028.github.io/lag-policy-engine-showcase/) |
 | [**LAG**](https://github.com/LuisP1028/LAG) | Lymphedema Treatment Act Knowledge Graph &amp; GraphRAG policy corpus |
 | [**platodoom.com**](https://github.com/LuisP1028/SkateAlley) | Interactive 3D Three.js spatial portfolio &amp; smoked-amber hologram hub · [**Live Site**](https://platodoom.com) |
