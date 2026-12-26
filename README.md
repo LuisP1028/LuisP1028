@@ -17,7 +17,7 @@
 
 ### About
 
-Building **open-source local AI tooling** (`npm i -g platodoom` — free Colab GPUs for solo devs), **GraphRAG &amp; ML pipelines**, and **spatial 3D systems** at [**platodoom.com**](https://platodoom.com).
+Building **AI dev tooling** (`npm i -g platodoom` — free open-source local AI for solo devs), **GraphRAG &amp; ML pipelines**, and **spatial 3D systems** at [**platodoom.com**](https://platodoom.com).
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
