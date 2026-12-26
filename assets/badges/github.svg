@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="148" height="26" viewBox="0 0 148 26" role="img" aria-label="GitHub: @LuisP1028">
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="26" viewBox="0 0 144 26" role="img" aria-label="GitHub: @LuisP1028">
   <defs>
     <clipPath id="r">
-      <rect width="148" height="26" rx="4" fill="#fff"/>
+      <rect width="144" height="26" rx="4" fill="#fff"/>
     </clipPath>
   </defs>
   <g clip-path="url(#r)">
-    <rect width="60" height="26" fill="#1a120a"/>
-    <rect x="60" width="88" height="26" fill="#2b1504"/>
+    <rect width="58" height="26" fill="#1a120a"/>
+    <rect x="58" width="86" height="26" fill="#2b1504"/>
   </g>
-  <rect x="0.5" y="0.5" width="147" height="25" rx="3.5" fill="none" stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="143" height="25" rx="3.5" fill="none" stroke="#fbbf24" stroke-opacity="0.30" stroke-width="1"/>
   <g text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="700" text-rendering="geometricPrecision">
-    <text x="30.0" y="17" fill="#d6c5ae">GitHub</text>
-    <text x="104.0" y="17" fill="#fef3c7">@LuisP1028</text>
+    <text x="29.0" y="17" fill="#d6c5ae">GitHub</text>
+    <text x="101.0" y="17" fill="#fef3c7">@LuisP1028</text>
   </g>
 </svg>
